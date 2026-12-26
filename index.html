@@ -40,15 +40,15 @@
     padding-left: 14px;
   }
   .screenshot-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 15px;
+    align-items: flex-start;
   }
   .screenshot-grid img {
-    width: 100%;
-    height: 240px;
-    object-fit: contain;
-    background: #111;
+    height: 240px;                /* Same height for all images */
+    width: auto;                  /* Proportional width based on each image's aspect ratio */
+    max-width: 100%;              /* Prevents overflow on mobile screens */
     border: 15px solid #e0e0e0;
     box-sizing: border-box;
   }
