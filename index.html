@@ -33,11 +33,17 @@
   .btn:hover {
     filter: brightness(1.1);
   }
-  .quote {
-    color: #444;
-    font-style: italic;
-    border-left: 4px solid #00b4d8;
-    padding-left: 14px;
+  .download-meta {
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+  }
+  .download-meta a {
+    color: #0077b6;
+    text-decoration: none;
+  }
+  .download-meta a:hover {
+    text-decoration: underline;
   }
   .screenshot-grid {
     display: flex;
@@ -46,9 +52,9 @@
     align-items: flex-start;
   }
   .screenshot-grid img {
-    height: 240px;                /* Same height for all images */
-    width: auto;                  /* Proportional width based on each image's aspect ratio */
-    max-width: 100%;              /* Prevents overflow on mobile screens */
+    height: 240px;
+    width: auto;
+    max-width: 100%;
     border: 15px solid #e0e0e0;
     box-sizing: border-box;
   }
@@ -61,7 +67,10 @@
 
 <p>PyTextOS is a very lightweight operating system built on the Linux Kernel. You can create and edit text documents, write CMD scripts, create folders, and repair the system using the SYSNMT utility. It is a 64-bit operating system and runs on old and new 64-bit hardware.</p>
 
-<p><a class="btn" href="https://github.com">Download PyTextOS</a></p>
+<div>
+  <a class="btn" href="https://github.com">Download PyTextOS</a>
+  <p class="download-meta">PyTextOS.iso (44.2 MB) · <a href="https://github.com">View Release Notes</a></p>
+</div>
 
 <h2>System Requirements</h2>
 <p>
