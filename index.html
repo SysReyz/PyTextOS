@@ -2,8 +2,21 @@
 <html>
 <head>
 <title>PyTextOS</title>
-<link href="https://googleapis.com" rel="stylesheet">
 <style>
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(https://gstatic.com) format('truetype');
+  }
+  @font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(https://gstatic.com) format('truetype');
+  }
   body {
     background: white;
     color: #111;
@@ -68,8 +81,8 @@
 <p>PyTextOS is a very lightweight operating system built on the Linux Kernel. You can create and edit text documents, write CMD scripts, create folders, and repair the system using the SYSNMT utility. It is a 64-bit operating system and runs on old and new 64-bit hardware.</p>
 
 <div>
-  <a class="btn" href="https://github.com">Download PyTextOS</a>
-  <p class="download-meta">PyTextOS.iso (44.2 MB) · <a href="https://github.com">View Release Notes</a></p>
+  <a id="iso-btn" class="btn" href="#">Download PyTextOS</a>
+  <p class="download-meta">PyTextOS.iso (44.2 MB) · <a id="release-link" href="#">View Release Notes</a></p>
 </div>
 
 <h2>System Requirements</h2>
@@ -96,6 +109,12 @@ Display: VGA text mode or Framebuffer
 </div>
 
 <p><i>The operating system is developed and maintained by SysReyz (pronounced as SIS-rays) on github</i></p>
+
+<script>
+  const base = ["https:", "", "github.com", "SysReyz", "PyTextOS"].join("/");
+  document.getElementById("iso-btn").href = base + "/releases/download/PyTextOS/PyTextOS.iso";
+  document.getElementById("release-link").href = base + "/releases/tag/PyTextOS";
+</script>
 
 </body>
 </html>
