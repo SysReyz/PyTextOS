@@ -1,38 +1,36 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>PyTextOS</title>
+
 <style>
-  @font-face {
-    font-family: 'Open Sans';
-    font-style: normal;
-    font-weight: 400;
-    font-display: swap;
-    src: url(https://gstatic.com) format('truetype');
+  * {
+    box-sizing: border-box;
   }
-  @font-face {
-    font-family: 'Open Sans';
-    font-style: normal;
-    font-weight: 700;
-    font-display: swap;
-    src: url(https://gstatic.com) format('truetype');
-  }
+
   body {
     background: white;
     color: #111;
-    font-family: 'Open Sans', sans-serif;
+    font-family: Arial, sans-serif;
     max-width: 1100px;
     margin: 60px auto;
     padding: 0 20px;
     line-height: 1.6;
   }
+
   h1 {
     font-size: 48px;
     margin-bottom: 0;
   }
+
   .tag {
     color: #555;
   }
+
   .btn {
     display: inline-block;
     background: linear-gradient(135deg, #0077b6, #00b4d8);
@@ -42,78 +40,157 @@
     text-decoration: none;
     font-weight: bold;
     box-shadow: 0 4px 14px rgba(0, 119, 182, 0.4);
+    transition: filter 0.2s;
   }
+
   .btn:hover {
     filter: brightness(1.1);
   }
+
   .download-meta {
     font-size: 14px;
     color: #555;
     margin-top: 8px;
   }
+
   .download-meta a {
     color: #0077b6;
     text-decoration: none;
   }
+
   .download-meta a:hover {
     text-decoration: underline;
   }
+
   .screenshot-grid {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
     align-items: flex-start;
   }
+
   .screenshot-grid img {
     height: 240px;
     width: auto;
     max-width: 100%;
-    border: 15px solid #e0e0e0;
-    box-sizing: border-box;
+    object-fit: contain;
+    border: 10px solid #e0e0e0;
+    border-radius: 4px;
+  }
+
+  @media (max-width: 600px) {
+    body {
+      margin-top: 25px;
+    }
+
+    h1 {
+      font-size: 38px;
+    }
+
+    .screenshot-grid img {
+      height: auto;
+      width: 100%;
+    }
   }
 </style>
 </head>
+
 <body>
 
 <h1>PyTextOS</h1>
-<p class="tag">A lightweight text-based operating system, a 44.2 MB ISO, and a 30 MB install size.</p>
 
-<p>PyTextOS is a very lightweight operating system built on the Linux Kernel. You can create and edit text documents, write CMD scripts, create folders, and repair the system using the SYSNMT utility. It is a 64-bit operating system and runs on old and new 64-bit hardware.</p>
+<p class="tag">
+  A lightweight text-based operating system, a 44.2 MB ISO,
+  and a 30 MB install size.
+</p>
+
+<p>
+  PyTextOS is a very lightweight operating system built on the Linux Kernel.
+  You can create and edit text documents, write CMD scripts,
+  create folders, and repair the system using the SYSNMT utility.
+  It is a 64-bit operating system and runs on old and new 64-bit hardware.
+</p>
 
 <div>
-  <a id="iso-btn" class="btn" href="#">Download PyTextOS</a>
-  <p class="download-meta">PyTextOS.iso (44.2 MB) · <a id="release-link" href="#">View Release Notes</a></p>
+  <a
+    id="iso-btn"
+    class="btn"
+    href="https://github.com/SysReyz/PyTextOS/releases/latest/download/PyTextOS.iso"
+  >
+    Download PyTextOS
+  </a>
+
+  <p class="download-meta">
+    PyTextOS.iso (44.2 MB) ·
+    <a
+      id="release-link"
+      href="https://github.com/SysReyz/PyTextOS/releases/latest"
+    >
+      View Release Notes
+    </a>
+  </p>
 </div>
 
 <h2>System Requirements</h2>
+
 <p>
-CPU: AMD Athlon 64 or Intel Pentium 4 600-series<br>
-RAM: 256MB<br>
-Storage: 128MB<br>
-Display: VGA text mode or Framebuffer
+  CPU: AMD Athlon 64 or Intel Pentium 4 600-series<br>
+  RAM: 256MB<br>
+  Storage: 128MB<br>
+  Display: VGA text mode or Framebuffer
 </p>
 
 <h2>How to Install</h2>
+
 <p>
-1. Boot the ISO<br>
-2. Select the drive where you want to install PyTextOS<br>
-3. Enter a System name, username, and password<br>
-4. Reboot<br>
+  1. Boot the ISO<br>
+  2. Select the drive where you want to install PyTextOS<br>
+  3. Enter a System name, username, and password<br>
+  4. Reboot
 </p>
 
 <h3>Screenshots and Previews</h3>
+
 <div class="screenshot-grid">
-  <img src="Screenshot%202026-12-26%20205304.png" alt="Login Screen">
-  <img src="Screenshot%202026-12-26%20210753.png" alt="Python Script Execution">
-  <img src="Screenshot%202026-12-26%20211027.png" alt="System Info">
+
+  <img
+    src="Screenshot%202026-12-26%20205304.png"
+    alt="PyTextOS Login Screen"
+    loading="lazy"
+  >
+
+  <img
+    src="Screenshot%202026-12-26%20210753.png"
+    alt="PyTextOS Python Script Execution"
+    loading="lazy"
+  >
+
+  <img
+    src="Screenshot%202026-12-26%20211027.png"
+    alt="PyTextOS System Information"
+    loading="lazy"
+  >
+
 </div>
 
-<p><i>The operating system is developed and maintained by SysReyz (pronounced as SIS-rays) on github</i></p>
+<p>
+  <i>
+    The operating system is developed and maintained by
+    SysReyz (pronounced as SIS-rays) on GitHub.
+  </i>
+</p>
 
 <script>
-  const base = ["https:", "", "github.com", "SysReyz", "PyTextOS"].join("/");
-  document.getElementById("iso-btn").href = base + "/releases/download/PyTextOS/PyTextOS.iso";
-  document.getElementById("release-link").href = base + "/releases/tag/PyTextOS";
+  const BASE_URL = "https://github.com/SysReyz/PyTextOS";
+
+  const DOWNLOAD_URL =
+    BASE_URL + "/releases/latest/download/PyTextOS.iso";
+
+  const RELEASE_URL =
+    BASE_URL + "/releases/latest";
+
+  document.getElementById("iso-btn").href = DOWNLOAD_URL;
+  document.getElementById("release-link").href = RELEASE_URL;
 </script>
 
 </body>
