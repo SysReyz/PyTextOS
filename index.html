@@ -2,39 +2,66 @@
 <html>
 <head>
 <title>PyTextOS</title>
-<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
-body{background:white;color:#111;font-family:'Open Sans',sans-serif;max-width:760px;margin:60px auto;padding:0 20px;line-height:1.6}
-h1{font-size:48px;margin-bottom:0}
-.tag{color:#555}
-.btn{display:inline-block;background:linear-gradient(135deg,#0077b6,#00b4d8);color:white;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(0,119,182,.4)}
-.btn:hover{filter:brightness(1.1)}
-.quote{color:#444;font-style:italic;border-left:4px solid #00b4d8;padding-left:14px}
-</style>
-<style>
+  body {
+    background: white;
+    color: #111;
+    font-family: 'Open Sans', sans-serif;
+    max-width: 760px;
+    margin: 60px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+  }
+  h1 {
+    font-size: 48px;
+    margin-bottom: 0;
+  }
+  .tag {
+    color: #555;
+  }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 14px rgba(0, 119, 182, 0.4);
+  }
+  .btn:hover {
+    filter: brightness(1.1);
+  }
+  .quote {
+    color: #444;
+    font-style: italic;
+    border-left: 4px solid #00b4d8;
+    padding-left: 14px;
+  }
   .screenshot-grid {
     display: grid;
-    grid-template-rows: repeat(2, 200px); /* 2 rows, each 200px tall */
-    grid-auto-flow: column;               /* Fills into columns to keep exactly 2 rows */
-    gap: 15px;                            /* 15px space between images */
+    grid-template-rows: repeat(2, 200px);
+    grid-auto-flow: column;
+    gap: 15px;
   }
-
   .screenshot-grid img {
     width: 100%;
     height: 100%;
-    object-fit: cover;                    /* Fills the box cleanly without stretching */
-    border: 15px solid #e0e0e0;           /* Optional: 15px solid frame around each image */
-    box-sizing: border-box;               /* Keeps the border inside the 200px height */
+    object-fit: cover;
+    border: 15px solid #e0e0e0;
+    box-sizing: border-box;
   }
 </style>
 </head>
 <body>
+
 <h1>PyTextOS</h1>
 <p class="tag">A lightweight text-based operating system, a 44.2 MB ISO, and a 30 MB install size.</p>
 
-<p>PyTextOS is a very lightweight operating system built on the Linux Kernel. You can create and edit text documents, write CMD scripts, create folders, and repair the system using the SYSNMT utility. It is a 64-bit operating systen and runs on old and new 64-bit hardware.</p>
+<p>PyTextOS is a very lightweight operating system built on the Linux Kernel. You can create and edit text documents, write CMD scripts, create folders, and repair the system using the SYSNMT utility. It is a 64-bit operating system and runs on old and new 64-bit hardware.</p>
 
-<p><a class="btn" href="https://github.com/SysReyz/PyTextOS/releases/tag/PyTextOS">Download PyTextOS</a></p>
+<p><a class="btn" href="https://github.com">Download PyTextOS</a></p>
 
 <h2>System Requirements</h2>
 <p>
@@ -43,6 +70,7 @@ RAM: 256MB<br>
 Storage: 128MB<br>
 Display: VGA text mode or Framebuffer
 </p>
+
 <h2>How to Install</h2>
 <p>
 1. Boot the ISO<br>
@@ -50,17 +78,19 @@ Display: VGA text mode or Framebuffer
 3. Enter a System name, username, and password<br>
 4. Reboot<br>
 </p>
+
 <h3>Screenshots and Previews</h3>
 <div class="screenshot-grid">
-  <img src="Screenshot 2026-12-26 205304.png" alt="Screenshot 1">
-  <img src="Screenshot 2026-12-26 205830.png" alt="Screenshot 2">
-  <img src="Screenshot 2026-12-26 210437.png" alt="Screenshot 3">
-  <img src="Screenshot 2026-12-26 210637.png" alt="Screenshot 4">
-  <img src="Screenshot 2026-12-26 210637.png" alt="Screenshot 5">
-  <img src="Screenshot 2026-12-26 210753.png" alt="Screenshot 6">
-  <img src="Screenshot 2026-12-26 211027.png" alt="Screenshot 7">
+  <img src="Screenshot%202026-12-26%20205304.png" alt="Screenshot 1">
+  <img src="Screenshot%202026-12-26%20205830.png" alt="Screenshot 2">
+  <img src="Screenshot%202026-12-26%20210437.png" alt="Screenshot 3">
+  <img src="Screenshot%202026-12-26%20210637.png" alt="Screenshot 4">
+  <img src="Screenshot%202026-12-26%20210637.png" alt="Screenshot 5">
+  <img src="Screenshot%202026-12-26%20210753.png" alt="Screenshot 6">
+  <img src="Screenshot%202026-12-26%20211027.png" alt="Screenshot 7">
 </div>
 
 <p><i>The operating system is developed and maintained by SysReyz (pronounced as SIS-rays) on github</i></p>
+
 </body>
 </html>
