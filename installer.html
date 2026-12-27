@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/PyTextOS/favicon.ico" type="image/x-icon">
+<title>How to Install PyTextOS</title>
+<style>
+*{box-sizing:border-box}
+body{background:white;color:#111;font-family:Arial,sans-serif;max-width:1100px;margin:60px auto;padding:0 20px;line-height:1.6}
+.layout{display:flex;gap:45px;align-items:flex-start}
+.side-nav{width:190px;position:sticky;top:40px;flex-shrink:0}
+.side-nav a{display:block;color:#111;text-decoration:none;padding:10px 2px;border-bottom:2px solid transparent}
+.side-nav a:hover{border-bottom:2px solid #bbb}
+.side-nav a.active{font-weight:bold;border-bottom:2px solid black}
+main{flex:1;min-width:0}
+h1{font-size:48px;margin-bottom:0}
+.btn{display:inline-block;background:linear-gradient(135deg,#0077b6,#00b4d8);color:white;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:bold;box-shadow:0 4px 14px rgba(0,119,182,.4)}
+@media(max-width:800px){.layout{flex-direction:column}.side-nav{width:100%;position:static}.side-nav a{display:inline-block;margin-right:18px}}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="side-nav">
+  <a href="index.html">Home</a>
+  <a class="active" href="installer.html">How to Install</a>
+  <a href="manual.html">User Guide</a>
+  <a href="cmdsyntax.html">CMD Syntax</a>
+</nav>
+<main>
+<h2>Installation</h2>
+<p>
+You will need a USB drive of any size as the ISO is only 44.2 MB<br>
+1. Write the ISO to a USB using Rufus in DD mode<br>
+2. Disable Secure Boot and enable Legacy/CSM boot in your BIOS/UEFI if it supports it.<br>
+3. Boot the PyTextOS ISO.<br>
+4. Select the drive where you want to install PyTextOS.<br>
+5. Enter a System name, username, and password.<br>
+6. Wait for formatting and copying to finish.<br>
+7. Reboot and remove the ISO/USB.
+</p>
+<p><strong>WARNING:</strong> Installing will format the selected drive.</p>
+</main>
+</div>
+</body>
+</html>
