@@ -174,13 +174,26 @@ Press ESC to restart.
 </div>
 
 <p>
-You can also type <code>BSOD TEST</code> in PyTextOS to see the blue screen yourself.
+You can also type <code>BSOD TEST</code> in PyTextOS to see the blue screen yourself. This simulates a blue screen that does not cause harm to your system.
 </p>
 
 <h2>Files and Folders</h2>
 <p>
 System files are in <code>/C/System</code>. Applications are in <code>/C/Apps</code>. The startup script is <code>/C/startup.cmd</code>.
 To create a folder, type MKDIR at the prompt followed by the name of the folder.
+</p>
+
+<h2>The SYSMNT Utility</h2>
+<p>
+The SYSMNT utility is a system maintenance utility that does minor checks and fixes to your system. If a file is corruped beyond repair and SYSMNT cannot repair
+it, you will have to reinstall the entire operating system. Before reinstalling, you must back up your files by running <code>sysmnt --bak-files</code>. This copies all your
+files into a folder called <code>backup.vhd</code> in your C drive. It is not a VHD image and is only a folder.
+</p>
+<p>
+It is very easy to use the SYSMNT utility because there is only three things you can do: back up your files, restore your files, and repair system files.<br>
+1. SYSMNT --FIX-FILES - This recreates non-important system files like the startup script.<br>
+2. SYSMNT --BAK-DATA - Back up all user data into a BACKUP folder in the drive root
+3. SYSMNT --RES-DATA - Restores all data from BACKUP.VHD
 </p>
 </main>
 </div>
