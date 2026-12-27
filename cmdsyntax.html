@@ -124,22 +124,75 @@
   <a class="active" href="cmdsyntax.html">CMD Syntax</a>
 </nav>
 <main>
-<h1>CMD Syntax</h1>
-<p>PyTextOS CMD scripts use the <code>.cmd</code>  fileextension. The startup script is <code>/C/startup.cmd</code>.</p>
-<h2>Example Script</h2>
-<pre>ECHO Welcome to PyTextOS
-DIR
-DISKINFO</pre>
-<h2>Common Commands</h2>
+<h1>CMD Script Syntax</h1>
 <p>
-<code>ECHO text</code> - print text<br>
-<code>DIR</code> - list files<br>
-<code>CD folder</code> - change folder<br>
-<code>EDIT filename</code> - edit file<br>
-<code>MPY filename.py</code> - run Python script<br>
-<code>HELPMENU</code> - view all commands
+PyTextOS CMD scripts use the <code>.cmd</code> file extension. The startup script is <code>/C/startup.cmd</code>.
+It also supports Python syntax which allows you to automate tasks. PyTextOS is case insesnetive and treats commands like
+<code>DIR</code> and <code>dir</code> as the same command.
 </p>
-<p><i>More CMD syntax will be documented in future versions.</i></p>
+<h2>Example Script</h2>
+<pre>
+DIR
+MKDIR NEW
+</pre>
+
+<h2>Variables</h2>
+<p>
+Variables are set like this where no spaces are allowed.
+</p>
+<pre>
+name="Noah"
+count=3
+</pre>
+<p>
+This will not work:
+</p>
+<pre>
+name = "Noah"
+name="John Doe"
+</pre>
+<p>
+Spaces in variables are not supported. This bug will be fixed in future versions.
+</p>
+
+<h2>Print</h2>
+<p>
+Print shows text or a variable.
+</p>
+<pre>
+print("Hello World")
+print(name)
+print("a b c")
+</pre>
+<p>
+Commas do not work in print. Use two print lines instead.
+</p>
+
+<h2>If and For statements</h2>
+<pre>
+if count == 3:
+    echo Count is three
+
+for i in range(3):
+    print(i)
+</pre>
+<p>
+The lines under IF and FOR must be indented.
+</p>
+
+<h2>Commands</h2>
+<p>
+Normal PyTextOS commands also work in CMD scripts.
+</p>
+<pre>
+DIR
+DISKINFO
+COPY a.txt b.txt
+mpy /C/Apps/hello.py
+</pre>
+<p>
+Lines starting with a '#' are comments. A script can have up to 256 lines.
+</p>
 </main>
 </div>
 </body>
