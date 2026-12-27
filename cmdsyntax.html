@@ -7,13 +7,27 @@
 <title>PyTextOS CMD Syntax</title>
 <style>
 *{box-sizing:border-box}
-body{background:white;color:#111;font-family:Arial,sans-serif;max-width:1100px;margin:60px auto;padding:0 20px;line-height:1.6}
-.layout{display:flex;gap:45px;align-items:flex-start}
-.side-nav{width:190px;position:sticky;top:40px;flex-shrink:0}
-.side-nav a{display:block;color:#111;text-decoration:none;padding:10px 2px;border-bottom:2px solid transparent}
-.side-nav a:hover{border-bottom:2px solid #bbb}
-.side-nav a.active{font-weight:bold;border-bottom:2px solid black}
-main{flex:1;min-width:0}
+body {
+  background: white;
+  color: #111;
+  font-family: Arial, sans-serif;
+  max-width: none;
+  margin: 60px 0;
+  padding: 0 40px 0 20px;
+  line-height: 1.6;
+}
+
+.layout {
+  display: flex;
+  gap: 45px;
+  align-items: flex-start;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  max-width: 900px;
+}
 h1{font-size:48px;margin-bottom:0}
 code{background:#eef6f9;padding:2px 6px;border-radius:5px}
 pre{background:#0b2233;color:#d9f4ff;padding:16px;border-radius:10px;overflow:auto}
