@@ -240,7 +240,7 @@ CPU, RAM and storage, type 'SYSINFO'. To see your disks, partitions and drive
 letters, type 'DISKINFO'. To see which drives you have, type 'FILES'.
 </p>
 <p>
-To see the date and time, type 'DATETIME'. To see your system name and username,
+To see the date and time, type 'DATETIME' at the input prompt. To see your system name and username,
 type 'WHOAMI'. To see the version and build of PyTextOS, type 'VER'.
 </p>
 <p>
@@ -254,10 +254,10 @@ PyTextOS can run more than one thing at a time. To see what is running, type
 'TASKMGR' or 'TASKLIST'. TASKLIST also shows CPU and RAM usage.
 </p>
 <p>
-To start a file, process or script in the background, type 'MKTSK' followed by
+To start a file, process, or script in the background, type 'MKTSK' followed by
 the name of the file. To stop a process, type 'KILLTASK' followed by the name
-of the process or its PID. You cannot kill init or the shell, the system will
-blue screen if you try.
+of the process or its PID. You cannot kill init or the shell otherwise the system will
+blue screen if you try to kill the init.
 </p>
 
 <h2>Script and App Commands</h2>
@@ -267,14 +267,18 @@ Python file to .mpy, type 'MPY-CROSS' followed by the name of the file. To run
 the original PYV552.PY, type 'LEGACY'.
 </p>
 <p>
+PYV552.PY is the original implementation of PyTextOS.
+</p>
+<p>
 To create a CMD script, type 'MKCMD' followed by the name of the script. This
-opens the editor. To run a CMD script, type 'RUN' followed by the name of the
+opens the editor. In the editor, you can write Python syntax, and run individual commands like DIR or CD. To run a CMD script, type 'RUN' followed by the name of the
 script. CMD scripts are explained in the CMD Syntax page.
 </p>
 <p>
 PyTextOS also has some built-in apps. Type 'CALC' for the calculator, 'TICTACTOE'
 for the tic tac toe game, and 'SGE' for the Simple Graphics Extension demo.
-To print text on the screen, type 'ECHO' followed by the text.
+To print text on the screen, type 'ECHO' followed by the text. The SGE demo will look
+weird because the implementation of the simple graphics extension is incomplete.
 </p>
 
 <h2>Maintenance Commands</h2>
