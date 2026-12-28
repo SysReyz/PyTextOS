@@ -195,6 +195,99 @@ It is very easy to use the SYSMNT utility because there is only three things you
 2. SYSMNT --BAK-DATA - Back up all user data into a BACKUP folder in the drive root
 3. SYSMNT --RES-DATA - Restores all data from BACKUP.VHD
 </p>
+
+<hr>
+
+<p>
+This user manual will teach you the basics of PyTextOS. It is a command line operating
+system where you type the commands. PyTextOS strips out the bloatware of a modern
+command line operating system by only keeping the essentials like a text-editor,
+a calculator, and a Python-based scripting language. PyTextOS is case-insensitive
+so you can type a command in uppercase or lowercase, and it will still work the same.
+</p>
+<p>
+The <b>Input Prompt</b> is where you type the commands and execute them. To view
+a list of all the commands, type 'HELP' at the Input Prompt. It will show a list
+of all commands, although, you cant see all of them at once, and the layout is
+messy. It will be fixed in future versions of PyTextOS.
+</p>
+<h2>File Managment Commands</h2>
+<p>
+These commands allow you to manage the files and folders on your disk. You can
+create folders, write text files, delete items, move and rename items, and
+run CMD scripts.
+</p>
+<p>
+To list items in a directory, type 'DIR' or 'LS' at the input prompt. This command
+shows you a list of all the items in the current directory. you can also specify
+which directory to list. For example, typing 'DIR /C/SYSTEM' at the input prompt and
+you are not in the System directory will list it's contents.
+</p>
+<p>
+To create a directory, type 'MKDIR' followed by the name of the directory at the
+input prompt. This creates a new directory where you can put some files in. To move
+items, type 'MOVE SRC PATH/TO/DESTINATION/DIR/SRC', for example 'MOVE file.txt folder/file.txt'.
+You need to specify the full destination path, including the file name.
+</p>
+<p>
+To delete items, you need to type 'DEL' followed by the item you want to delete. This
+will permanently delete the item and cannot be recovered.
+</p>
+<h2>System Commands</h2>
+<p>
+These commands show information about your system and control it. To see your
+CPU, RAM and storage, type 'SYSINFO'. To see your disks, partitions and drive
+letters, type 'DISKINFO'. To see which drives you have, type 'FILES'.
+</p>
+<p>
+To see the date and time, type 'DATETIME'. To see your system name and username,
+type 'WHOAMI'. To see the version and build of PyTextOS, type 'VER'.
+</p>
+<p>
+To clear the screen, type 'CLEAR' or 'CLS'. To restart the system, type 'RESTART'.
+To shut down, type 'EXIT'.
+</p>
+
+<h2>Task Commands</h2>
+<p>
+PyTextOS can run more than one thing at a time. To see what is running, type
+'TASKMGR' or 'TASKLIST'. TASKLIST also shows CPU and RAM usage.
+</p>
+<p>
+To start a file, process or script in the background, type 'MKTSK' followed by
+the name of the file. To stop a process, type 'KILLTASK' followed by the name
+of the process or its PID. You cannot kill init or the shell, the system will
+blue screen if you try.
+</p>
+
+<h2>Script and App Commands</h2>
+<p>
+To run a Python file, type 'MPY' followed by the name of the file. To compile a
+Python file to .mpy, type 'MPY-CROSS' followed by the name of the file. To run
+the original PYV552.PY, type 'LEGACY'.
+</p>
+<p>
+To create a CMD script, type 'MKCMD' followed by the name of the script. This
+opens the editor. To run a CMD script, type 'RUN' followed by the name of the
+script. CMD scripts are explained in the CMD Syntax page.
+</p>
+<p>
+PyTextOS also has some built-in apps. Type 'CALC' for the calculator, 'TICTACTOE'
+for the tic tac toe game, and 'SGE' for the Simple Graphics Extension demo.
+To print text on the screen, type 'ECHO' followed by the text.
+</p>
+
+<h2>Maintenance Commands</h2>
+<p>
+To maintain your system, type 'SYSMNT' followed by a flag. Type 'SYSMNT --help'
+to see all the flags. SYSMNT can check your system files, fix missing folders,
+back up your data and restore it.
+</p>
+<p>
+To view the PATH and variables, type 'PATHMGR'. To see a list of all BSOD error
+codes, type 'ERRORS'. To see the blue screen yourself, type 'BSOD' followed by
+an error code, for example 'BSOD TEST'. Press ESC to restart.
+</p>
 </main>
 </div>
 </body>
