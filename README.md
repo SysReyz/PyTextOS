@@ -12,4 +12,4 @@ To install all build packages, run `apk add build-base bc bison flex elfutils-de
 
 ---
 
-Download the source file named 'sysrey-source' and put it in your C drive. Run `build.sh` to compile and build PyTextOS. ALl source code is inside `build.sh`
+Download the source file named 'sysrey-source' and put it in your C drive. Run `build.sh` to compile and build PyTextOS. All source code is inside `build.sh`
