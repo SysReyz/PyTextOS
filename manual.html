@@ -146,13 +146,11 @@
 <main>
 <h1>User Guide</h1>
 <p>
-After installing PyTextOS, press any key to reboot, and log in with your password. If you forgot it, you have to reinstall because PyTextOS does not hve a way to recover your password.
-</p>
-<p>
-
+After installing PyTextOS, press any key to reboot, and log in with your password. If you forgot it, you have to reinstall because PyTextOS does not have a way to recover your password.
 </p>
 
 <h2>BSOD Error Codes</h2>
+<p>
 When something goes very wrong, PyTextOS shows a blue screen.
 Press ESC to restart.
 </p>
@@ -186,12 +184,12 @@ To create a folder, type MKDIR at the prompt followed by the name of the folder.
 
 <h2>The SYSMNT Utility</h2>
 <p>
-The SYSMNT utility is a system maintenance utility that does minor checks and fixes to your system. If a file is corruped beyond repair and SYSMNT cannot repair
-it, you will have to reinstall the entire operating system. Before reinstalling, you must back up your files by running <code>sysmnt --bak-files</code>. This copies all your
+The SYSMNT utility is a system maintenance utility that does minor checks and fixes to your system. If a file is corrupted beyond repair and SYSMNT cannot repair
+it, you will have to reinstall the entire operating system. Before reinstalling, you must back up your files by running <code>sysmnt --bak-data</code>. This copies all your
 files into a folder called <code>backup.vhd</code> in your C drive. It is not a VHD image and is only a folder.
 </p>
 <p>
-It is very easy to use the SYSMNT utility because there is only three things you can do: back up your files, restore your files, and repair system files.<br>
+It is very easy to use the SYSMNT utility because there are only three things you can do: back up your files, restore your files, and repair system files.<br>
 1. SYSMNT --FIX-FILES - This recreates non-important system files like the startup script.<br>
 2. SYSMNT --BAK-DATA - Back up all user data into a BACKUP folder in the drive root
 3. SYSMNT --RES-DATA - Restores all data from BACKUP.VHD
@@ -209,10 +207,10 @@ so you can type a command in uppercase or lowercase, and it will still work the 
 <p>
 The <b>Input Prompt</b> is where you type the commands and execute them. To view
 a list of all the commands, type 'HELP' at the Input Prompt. It will show a list
-of all commands, although, you cant see all of them at once, and the layout is
+of all commands, although you can't see all of them at once, and the layout is
 messy. It will be fixed in future versions of PyTextOS.
 </p>
-<h2>File Managment Commands</h2>
+<h2>File Management Commands</h2>
 <p>
 These commands allow you to manage the files and folders on your disk. You can
 create folders, write text files, delete items, move and rename items, and
@@ -220,9 +218,9 @@ run CMD scripts.
 </p>
 <p>
 To list items in a directory, type 'DIR' or 'LS' at the input prompt. This command
-shows you a list of all the items in the current directory. you can also specify
+shows you a list of all the items in the current directory. You can also specify
 which directory to list. For example, typing 'DIR /C/SYSTEM' at the input prompt and
-you are not in the System directory will list it's contents.
+you are not in the System directory will list its contents.
 </p>
 <p>
 To create a directory, type 'MKDIR' followed by the name of the directory at the
